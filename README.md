@@ -27,20 +27,24 @@
 
 ## Open Source Contributions
 
-Merged contributions to open-source projects in computer vision, robotics, and developer tooling.
+**24 merged pull requests across 14 projects** in computer vision, robotics, scientific computing, and developer tooling.
 
 | Project | Merged PRs |
 | --- | --- |
 | [Roboflow RF-DETR](https://github.com/roboflow/rf-detr) | [#1569](https://github.com/roboflow/rf-detr/pull/1569), [#1570](https://github.com/roboflow/rf-detr/pull/1570), [#1571](https://github.com/roboflow/rf-detr/pull/1571) |
 | [Roboflow Supervision](https://github.com/roboflow/supervision) | [#2639](https://github.com/roboflow/supervision/pull/2639), [#2640](https://github.com/roboflow/supervision/pull/2640), [#2641](https://github.com/roboflow/supervision/pull/2641) |
 | [Trimesh](https://github.com/mikedh/trimesh) | [#2630](https://github.com/mikedh/trimesh/pull/2630) |
-| [urfave/cli](https://github.com/urfave/cli) | [#2480](https://github.com/urfave/cli/pull/2480) |
+| [urfave/cli](https://github.com/urfave/cli) | [#2480](https://github.com/urfave/cli/pull/2480), [#2481](https://github.com/urfave/cli/pull/2481) |
 | [Kornia](https://github.com/kornia/kornia) | [#5092](https://github.com/kornia/kornia/pull/5092) |
 | [Optuna](https://github.com/optuna/optuna) | [#6880](https://github.com/optuna/optuna/pull/6880) |
 | [TOMLKit](https://github.com/python-poetry/tomlkit) | [#660](https://github.com/python-poetry/tomlkit/pull/660) |
 | [RobotecAI RAI](https://github.com/RobotecAI/rai) | [#876](https://github.com/RobotecAI/rai/pull/876) |
 | [Rione at Home](https://github.com/Rione-at-Home/ros2_crane_and_turtle_ws) | [#2](https://github.com/Rione-at-Home/ros2_crane_and_turtle_ws/pull/2) |
 | [ROS 2 Crane Plus](https://github.com/Gil-gil-glitch/ros2_crane_plus_ws) | [#3](https://github.com/Gil-gil-glitch/ros2_crane_plus_ws/pull/3), [#6](https://github.com/Gil-gil-glitch/ros2_crane_plus_ws/pull/6) |
+| [{fmt}](https://github.com/fmtlib/fmt) | [#4991](https://github.com/fmtlib/fmt/pull/4991), [#4992](https://github.com/fmtlib/fmt/pull/4992), [#4993](https://github.com/fmtlib/fmt/pull/4993) |
+| [CLI11](https://github.com/CLIUtils/CLI11) | [#1479](https://github.com/CLIUtils/CLI11/pull/1479) |
+| [Pint](https://github.com/hgrecco/pint) | [#2499](https://github.com/hgrecco/pint/pull/2499), [#2500](https://github.com/hgrecco/pint/pull/2500) |
+| [Pinocchio](https://github.com/stack-of-tasks/pinocchio) | [#2960](https://github.com/stack-of-tasks/pinocchio/pull/2960), [#2961](https://github.com/stack-of-tasks/pinocchio/pull/2961) |
 
 [View all merged pull requests](https://github.com/pulls?q=is%3Apr+author%3AINo-xious+is%3Amerged+-user%3AINo-xious+is%3Apublic)
 
