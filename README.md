@@ -39,8 +39,6 @@
 | [Optuna](https://github.com/optuna/optuna) | [#6880](https://github.com/optuna/optuna/pull/6880) |
 | [TOMLKit](https://github.com/python-poetry/tomlkit) | [#660](https://github.com/python-poetry/tomlkit/pull/660) |
 | [RobotecAI RAI](https://github.com/RobotecAI/rai) | [#876](https://github.com/RobotecAI/rai/pull/876) |
-| [Rione at Home](https://github.com/Rione-at-Home/ros2_crane_and_turtle_ws) | [#2](https://github.com/Rione-at-Home/ros2_crane_and_turtle_ws/pull/2) |
-| [ROS 2 Crane Plus](https://github.com/Gil-gil-glitch/ros2_crane_plus_ws) | [#3](https://github.com/Gil-gil-glitch/ros2_crane_plus_ws/pull/3), [#6](https://github.com/Gil-gil-glitch/ros2_crane_plus_ws/pull/6) |
 | [{fmt}](https://github.com/fmtlib/fmt) | [#4991](https://github.com/fmtlib/fmt/pull/4991), [#4992](https://github.com/fmtlib/fmt/pull/4992), [#4993](https://github.com/fmtlib/fmt/pull/4993) |
 | [CLI11](https://github.com/CLIUtils/CLI11) | [#1479](https://github.com/CLIUtils/CLI11/pull/1479) |
 | [Pint](https://github.com/hgrecco/pint) | [#2499](https://github.com/hgrecco/pint/pull/2499), [#2500](https://github.com/hgrecco/pint/pull/2500) |
